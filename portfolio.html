@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      integrity="sha512-..."
+      crossorigin="anonymous"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="portfolio.css" />
+    <link
+      rel="icon"
+      href="./Gerold - Personal Portfolio React NextJs Template_files/logo.ico"
+      type="image/x-icon"
+    />
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />  
+  </head>
+  
+  <body>
+    <!-- navigation -->
+
+    <div class="navbar animate__animated animate__bounce flex spacebetween item-center ">
+      <div class="mlogofix flex spacebetween item-center">
+        <img src="./logo-dark.webp" alt="" class="logo" />
+        
+        <div class="flex">
+          <a href="" class=" btnhireme2 font-sora"
+              >Hire Me!
+              <span class="arrow"
+                ><i
+                  class="fa-solid fa-arrow-up fa-rotate-by fa-sm"
+                  style="color: #ffffff; --fa-rotate-angle: 50deg"
+                ></i></span></a>
+            <div class="menuset">
+              <span><i onclick=abc() class="fa-solid fa-bars fa-lg menubar"  id="menubar" style="color: #ffffff; "></i></span>
+              <span><i onclick=abc() class="fa-solid fa-xmark fa-xl  menuclose " id="menuclose" style="color: #ffffff; "></i></span>
+            </div>
+        </div>
+      </div>
+      <div class="linkbtn flex item-center" id="linkbtn">
+        <div class="navbarlink">
+          <ul class="linklist flex">
+            <li class="nlink"><a href="" class="navlink"> Services</a></li>
+            <li class="nlink"><a href="" class="navlink">Works</a></li>
+            <li class="nlink"><a href="" class="navlink">Resume</a></li>
+            <li class="nlink"><a href="" class="navlink">Skills</a></li>
+            <li class="nlink"><a href="" class="navlink">Testimonials</a></li>
+            <li class="nlink"><a href="" class="navlink">Contact</a></li>
+          </ul>
+        </div>
+        <div class="btnnav  flex item-center justify-center" id ="btnnav">
+         
+          <a href="#" class="socialmedia flex justify-center item-center">
+            
+            <i class="fa-brands fa-facebook-f fa-sm"> 
+            
+            </i>
+          </a>
+
+          <a href="#" class="socialmedia flex justify-center item-center">
+              
+            <i class="fa-brands fa-linkedin-in fa-sm"></i>
+          </a>
+          <a href="#" class="socialmedia flex justify-center item-center">
+            <i class="fa-brands fa-github fa-sm"></i>
+          </a>
+
+          <a href="#" class="socialmedia flex justify-center item-center">
+            <i class="fa-brands fa-dribbble"></i>
+          </a>
+         
+          <li class="">
+            <a href="" class="btnhireme font-sora"
+              >Hire Me!
+              <span class="arrow"
+                ><i
+                  class="fa-solid fa-arrow-up fa-rotate-by fa-sm"
+                  style="color: #ffffff; --fa-rotate-angle: 50deg"
+                ></i></span
+            ></a>
+          </li>
+        </div>
+      </div>      
+    </div>
+
+      <!-- banner -->
+
+      <div class="banner flex item-center">
+        <div class="backgroundimgset">
+          <img src="./backgroundimage.png" alt="" class="backgroundimg" />
+          <div class="bannersection2">
+            <div class="tj-hero-5-thumb-shape-3 hidden lg:block">
+              <span>Become a</span><span>Pro Designer</span>
+            </div>
+            <div class="tj-hero-5-thumb-shape-4 hidden lg:block">
+              <div class="tj-hero-5-thumb-shape-4-text-animed">
+                <h2 class="first font-sora">UI</h2>
+                <h2 class="second font-sora">UI</h2>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="container">
+          <div
+            class="bannersection1 font-sora color-white flex f-column spacearound"
+          >
+            <div>
+              <p class="title">
+                <span><img src="./hi.png" alt="" id="hiimg" /></span> Hi There,
+                I am Gerold
+              </p>
+            </div>
+            <div class="bannerheadingset">
+              <p class="bannersubheading font-sora">
+                Designs for the Digital World
+              </p>
+            </div>
+            <div class="bannerperaset">
+              <p class="font-sora bannerpera">
+                I break down complex user experience problems to create
+                integrity focused solutions that connect billions of people
+              </p>
+            </div>
+            <div class="">
+              <a href="" class="color-white font-sora nlink learnmore"
+                >Download CV
+                <span
+                  ><i
+                    class="fa-solid fa-download fa-sm"
+                    style="color: #ffffff"
+                  ></i
+                ></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- brand animation page -->
+      <div class="brandanimation">
+        <div class="swiper mySwiper2">
+          <div
+            class="swiper-wrapper brandscroll brandswiper flex item-center justify-center">
+            <div class="swiper-slide">
+              <img
+                src="./Gerold - Personal Portfolio React NextJs Template_files/roll-img1.png"
+                alt=""
+                class="scrollimg"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="./Gerold - Personal Portfolio React NextJs Template_files/roll-img2.png"
+                alt=""
+                class="scrollimg"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="./Gerold - Personal Portfolio React NextJs Template_files/roll-img3.png"
+                alt=""
+                class="scrollimg"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="./Gerold - Personal Portfolio React NextJs Template_files/roll-img4.png"
+                alt=""
+                class="scrollimg"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="./Gerold - Personal Portfolio React NextJs Template_files/roll-img5.png"
+                alt=""
+                class="scrollimg"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="./Gerold - Personal Portfolio React NextJs Template_files/roll-img6.png"
+                alt=""
+                class="scrollimg"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="./Gerold - Personal Portfolio React NextJs Template_files/roll-img7.png"
+                alt=""
+                class="scrollimg"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="./Gerold - Personal Portfolio React NextJs Template_files/roll-img8.png"
+                alt=""
+                class="scrollimg"
+              />
+            </div>
+          </div>
+
+          
+        </div>
+      </div>
+
+      <!-- measuring success -->
+
+      <div class="measurepage bgblack">
+        <div class="circle"></div>
+        <div class="container">
+          <div class="mesuredetails">
+            <div class="mesureheadingset">
+              <p class="heading ">BEHIND THE PIXELS</p>
+            </div>
+            <div class="mesuresubheadinset">
+              <p class="subheading mesureheading">Measuring Success</p>
+            </div>
+            <div class="mesureboxs flex spacebetween">
+              <div class="mesurebox flex f-column item-center justify-center">
+                <div class="flex item-center">
+                <div class="num text-center color-white mboxtitle" data-num="14">00 </div>
+                <span class="color-white color-white mboxtitle">K</span>
+              </div>
+
+                <div class="text-center color-white mboxpera">
+                  Job achievements
+                </div>
+              </div>
+
+              <div class="mesurebox flex f-column item-center justify-center">
+                <div class="flex item-center">
+                <div class="num text-center color-white mboxtitle" data-num="50"></div>
+                  <span class="color-white color-white mboxtitle">%</span>
+                </div>
+                <div class="text-center color-white mboxpera">
+                  Job achievements
+                </div>
+              </div>
+
+              <div class="mesurebox flex f-column item-center justify-center">
+                <div class="flex item-center">
+                <div class="num text-center color-white mboxtitle" data-num="1.5">00</div>
+                <span class="color-white color-white mboxtitle">+</span>
+                </div>
+                <div class="text-center color-white mboxpera">
+                  Years of Experience
+                </div>
+              </div>
+
+              <div class="mesurebox flex f-column item-center justify-center">
+                <div class="flex item-center">
+                <div class="num text-center color-white mboxtitle" data-num="50">00</div>
+                <span class="color-white color-white mboxtitle">K</span>
+                </div>
+                <div class="text-center color-white mboxpera">
+                  Happy Clients
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- success by number -->
+      <div class="successbypage flex f-column">
+        <div class="container">
+          <p class="heading text-center">BEHIND THE PIXELS</p>
+          <div class="flex justify-center">
+            <p class="subheading subheadingwidth text-center">
+              Measuring Success By Numbers
+            </p>
+          </div>
+
+          <div class="designbox flex f-column item-center">
+            <div class="uibox   ">
+              <div class="   flex  spacebetween item-center">
+              <div class="uidetails flex f-column spacebetween">
+                <p class="uiheading font-sora color-white">
+                  <span class="color-purple">01.</span>UI/UX Design
+                </p>
+              </div>
+              <div class="arrows">
+                <i class="uiarrow fa-solid fa-arrow-up fa-rotate-by fa-xl"></i>
+              </div>
+            </div>
+           
+            </div>
+
+            <div class="uibox flex spacebetween item-center">
+              <div class="uidetails flex">
+                <p class="uiheading font-sora color-white">
+                  <span class="color-purple">02.</span>Branding Design
+                </p>
+              </div>
+
+              <div class="arrows">
+                <i class="uiarrow fa-solid fa-arrow-up fa-rotate-by fa-xl"></i>
+              </div>
+            </div>
+
+            <div class="uibox flex spacebetween item-center">
+              <div class="uidetails">
+                <p class="uiheading font-sora color-white">
+                  <span class="color-purple">03.</span> UI Research
+                </p>
+              </div>
+              <div class="arrows">
+                <i class="uiarrow fa-solid fa-arrow-up fa-rotate-by fa-xl"></i>
+              </div>
+            </div>
+
+            <div class="uibox flex spacebetween item-center">
+              <div class="uidetails">
+                <p class="uiheading font-sora color-white">
+                  <span class="color-purple">04.</span> UX Modifacation
+                </p>
+              </div>
+              <div class="arrows">
+                <i class="uiarrow fa-solid fa-arrow-up fa-rotate-by fa-xl"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- work for client page -->
+    <div class="clientpage">
+      <div class="container">
+        <div class="clientsubheading flex spacearound item-center">
+          <div class="">
+            <p class="heading clientheading">BEHIND THE PIXELS</p>
+            <p class="subheading clientsubwidth">
+              Recent work for International clients
+            </p>
+          </div>
+          <div class="btnset">
+            <a href="#" class="learnmore font-sora"
+              >Explore More
+              <span class="arrow"
+                ><i
+                  class="fa-solid fa-arrow-up fa-rotate-by fa-sm"
+                  style="color: #ffffff; --fa-rotate-angle: 50deg"
+                ></i
+              ></span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper mySwiper clientboxs">
+        <div class="swiper-wrapper clientswiper flex">
+          <div class="swiper-slide clientslide">
+            <div class="clientbox flex f-column spacebetween">
+              <div class="clientimage flex justify-center">
+                <img
+                  src="./Gerold - Personal Portfolio React NextJs Template_files/3.jpg"
+                  alt=""
+                  class="clientimg"
+                />
+              </div>
+              <div class="clientdetails flex spacebetween item-center">
+                <div class="clientname">
+                  <div class="font-sora color-white">
+                    <p class="cheading">Sebastian</p>
+                  </div>
+                  <div class="font-sora color-white cpera">
+                    Project about precision and information.
+                  </div>
+                </div>
+                <div class="clientbtn">
+                  <a href="#" class="clientbtnlink">
+                    <i
+                      class="fa-solid fa-arrow-right arrowclient fa-rotate-by fa-2xl"
+                      style="--fa-rotate-angle: 330deg"
+                    ></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide clientslide">
+            <div class="clientbox flex f-column spacebetween">
+              <div class="clientimage">
+                <img
+                  src="./Gerold - Personal Portfolio React NextJs Template_files/1.jpg"
+                  alt=""
+                  class="clientimg"
+                />
+              </div>
+              <div class="clientdetails flex spacebetween item-center">
+                <div class="clientname">
+                  <div class="font-sora color-white">
+                    <p class="cheading">Mochnix Project</p>
+                  </div>
+                  <div class="font-sora color-white cpera">
+                    Project about precision and information.
+                  </div>
+                </div>
+                <div class="clientbtn">
+                  <a href="#" class="clientbtnlink">
+                    <i
+                      class="fa-solid fa-arrow-right fa-rotate-by fa-2xl"
+                      style="--fa-rotate-angle: 330deg"
+                    ></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide clientslide">
+            <div class="clientbox flex f-column spacebetween">
+              <div class="clientimage">
+                <img
+                  src="./Gerold - Personal Portfolio React NextJs Template_files/2.jpg"
+                  alt=""
+                  class="clientimg"
+                />
+              </div>
+              <div class="clientdetails flex spacebetween item-center">
+                <div class="clientname">
+                  <div class="font-sora color-white">
+                    <p class="cheading">Deloitte</p>
+                  </div>
+                  <div class="font-sora color-white cpera">
+                    Project about precision and information.
+                  </div>
+                </div>
+                <div class="clientbtn">
+                  <a href="#" class="clientbtnlink">
+                    <i
+                      class="fa-solid fa-arrow-right fa-rotate-by fa-2xl"
+                      style="--fa-rotate-angle: 330deg"
+                    ></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide clientslide">
+            <div class="clientbox flex f-column spacebetween">
+              <div class="clientimage">
+                <img
+                  src="./Gerold - Personal Portfolio React NextJs Template_files/4.jpg"
+                  alt=""
+                  class="clientimg"
+                />
+              </div>
+              <div class="clientdetails flex spacebetween item-center">
+                <div class="clientname">
+                  <div class="font-sora color-white">
+                    <p class="cheading">New Age</p>
+                  </div>
+                  <div class="font-sora color-white cpera">
+                    Project about precision and information.
+                  </div>
+                </div>
+                <div class="clientbtn">
+                  <a href="#" class="clientbtnlink">
+                    <i
+                      class="fa-solid fa-arrow-right fa-rotate-by fa-2xl"
+                      style="--fa-rotate-angle: 330deg"
+                    ></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination1"></div>
+      </div>
+    </div>
+
+    <!-- education and awards page -->
+    <div class="awardspage">
+      <div class="container">
+        <div class="awardpagedetails flex f-column item-center">
+          <div class="circle2"></div>
+          <p class="heading text-center">BEHIND THE PIXELS</p>
+          <div class="flex justify-center">
+            <p class="subheading awardssubwidth  animate__animated animate__backInDown">
+              My Experience, Education & Awards
+            </p>
+          </div>
+          <div class="awardscategory1 flex justify-center">
+            <ul class="awardscategory flex item-center justify-center">
+              <a href="#" class="btncate">
+                <p class="color-white font-sora catehover">Experiences</p>
+              </a>
+              <a href="#" class="btncate"
+                ><p class="color-white font-sora catehover">Education</p></a
+              >
+              <a href="#" class="btncate"
+                ><p class="color-white font-sora catehover">Awards</p></a
+              >
+            </ul>
+          </div>
+
+          <div class="awardsboxs">
+            <div class="awardsbox flex spacearound border-bottom">
+              <div class="awardicon">
+                <img
+                  src="./Gerold - Personal Portfolio React NextJs Template_files/h4-work-1.png"
+                  alt=""
+                />
+              </div>
+              <div class="awardboxdetails font-sora item-center spacebetween">
+                <p class="awardtitle color-white">X4 Red dot Design Award</p>
+                <p class="awardsubtitle color-white">UI/UX DESIGN</p>
+                <p class="awardpera color-grey">
+                  I'm winner of the world's most prestigious web designthat has
+                  more-or-less normal awards in the fields.
+                </p>
+              </div>
+              <div class="flex awarddateset">
+                <span
+                  ><i
+                    class="fa-regular fa-calendar fa-xl"
+                    style="color: #8750f7"
+                  ></i
+                ></span>
+                <p class="color-grey font-sora awardyear">2024</p>
+              </div>
+            </div>
+
+            <div class="awardsbox flex spacearound border-bottom">
+              <div class="awardicon">
+                <img
+                  src="./Gerold - Personal Portfolio React NextJs Template_files/h4-work-2.png"
+                  alt=""
+                />
+              </div>
+              <div class="awardboxdetails font-sora item-center spacebetween">
+                <p class="awardtitle color-white">x2 W3 Code Award</p>
+                <p class="awardsubtitle color-white">Development</p>
+                <p class="awardpera color-grey">
+                  I'm winner of the world's most prestigious web designthat has
+                  more-or-less normal awards in the fields.
+                </p>
+              </div>
+              <div class="flex awarddateset">
+                <span
+                  ><i
+                    class="fa-regular fa-calendar fa-xl"
+                    style="color: #8750f7"
+                  ></i
+                ></span>
+                <p class="color-grey font-sora awardyear">2022</p>
+              </div>
+            </div>
+
+            <div class="awardsbox flex spacearound">
+              <div class="awardicon">
+                <img
+                  src="./Gerold - Personal Portfolio React NextJs Template_files/h4-work-3.png"
+                  alt=""
+                />
+              </div>
+              <div class="awardboxdetails font-sora item-center spacebetween">
+                <p class="awardtitle color-white">x1 IF Product Design Award</p>
+                <p class="awardsubtitle color-white">UI/UX Designer</p>
+                <p class="awardpera color-grey">
+                  I'm winner of the world's most prestigious web designthat has
+                  more-or-less normal awards in the fields.
+                </p>
+              </div>
+              <div class="flex awarddateset">
+                <span
+                  ><i
+                    class="fa-regular fa-calendar fa-xl"
+                    style="color: #8750f7"
+                  ></i
+                ></span>
+                <p class="color-grey font-sora awardyear">2020</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- skill page -->
+    <div class="skillpage">
+      <div class="container">
+        <div class="skilldetails">
+          <p class="heading font-sora text-center">SKILLS</p>
+          <p class="subheading text-center">The Tools and Techniques</p>
+          <div class="skillboxs flex spacearound ">
+            <div class="skillbox  flex f-column spacearound ">
+              <div class="skillicon flex item-center spacearound">
+                <div class="skillcircle flex item-center justify-center">
+                  <img
+                    src="./Gerold - Personal Portfolio React NextJs Template_files/figma.svg"
+                    alt=""
+                    class="skillimg"
+                  />
+                </div>
+
+                <p class="awardtitle color-white font-sora">Figma</p>
+              </div>
+              <div class="skilldeta">
+                <p class="skillpera font-sora color-white">
+                  I have had the opportunity to work on several projects.
+                </p>
+                <p class="font-sora color-white text-right">92%</p>
+                <div class="progressbar">
+                  <div class="figma "></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="skillbox flex f-column spacearound ">
+              <div class="skillicon flex item-center spacearound">
+                <div class="skillcircle flex item-center justify-center">
+                  <img
+                    src="./Gerold - Personal Portfolio React NextJs Template_files/sketch.svg"
+                    alt=""
+                    class="skillimg"
+                  />
+                </div>
+
+                <p class="awardtitle color-white font-sora">Sketch</p>
+              </div>
+              <div class="skilldeta">
+                <p class="skillpera font-sora color-white">
+                  I have had the opportunity to work on several projects.
+                </p>
+                <p class="font-sora color-white text-right">80%</p>
+                <div class="progressbar">
+                  <div class="sketch "></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="skillbox flex f-column spacearound ">
+              <div class="skillicon flex item-center spacearound">
+                <div class="skillcircle flex item-center justify-center">
+                  <img
+                    src="./Gerold - Personal Portfolio React NextJs Template_files/xd.svg"
+                    alt=""
+                    class="skillimg"
+                  />
+                </div>
+
+                <p class="awardtitle color-white font-sora">XD</p>
+              </div>
+              <div class="skilldeta">
+                <p class="skillpera font-sora color-white">
+                  I have had the opportunity to work on several projects.
+                </p>  
+                <p class="font-sora color-white text-right">85%</p>
+                <div class="progressbar">
+                  <div class="xd "></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="skillbox flex f-column spacearound ">
+              <div class="skillicon flex item-center spacearound">
+                <div class="skillcircle flex item-center justify-center">
+                  <img
+                    src="./Gerold - Personal Portfolio React NextJs Template_files/wp.svg"
+                    alt=""
+                    class="skillimg"
+                  />
+                </div>
+
+                <p class="awardtitle color-white font-sora">WordPess</p>
+              </div>
+              <div class="skilldeta">
+                <p class="skillpera font-sora color-white">
+                  I have had the opportunity to work on several projects.
+                </p>
+                <p class="font-sora color-white text-right">99%</p>
+                <div class="progressbar">
+                  <div class="wordpress "></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- client feedback -->
+    <div class="feedbackpage">
+      <div class="container">
+        <div class="feedback">
+          <p class="heading text-center font-sora">CLEINT FEEDBACK</p>
+          <p class="subheading text-center font-sora">Hear From My Clients</p>
+
+          <!-- Swiper -->
+          <div class="swiper mySwiper1">
+            <div class="swiper-wrapper feedbackboxs spacearound">
+              <div class="swiper-slide feedbox">
+                <div class="feedpera font-sora color-grey border-bottom">
+                  Taylor is a professional Designer really my business by
+                  providing value to my business. Taylor is a professional
+                  Designer he really helps my business by providing value to my
+                  business. Taylor is a professional.
+                </div>
+
+                <div class="feedbackdetails flex item-end spacebetween">
+                  <div class="flex item-center">
+                    <div class="feedcircle flex item-center justify-center">
+                      <img
+                        src="./Gerold - Personal Portfolio React NextJs Template_files/2(1).jpg"
+                        alt=""
+                        class="feedimg"
+                      />
+                    </div>
+                    <div class="awardtitlepera">
+                      <p class="awardtitle color-white font-sora">Tim Bailey</p>
+                      <p class="feedposition color-white font-sora">
+                        SEO Specialist, Theme Junction
+                      </p>
+                      <ul class="rating2 flex flex-end spacebetween">
+                        <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                        <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                        <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                        <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                        <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <ul class="rating flex flex-end spacebetween">
+                    <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                    <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                    <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                    <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                    <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                  </ul>
+                </div>
+                <ul class="rating3 flex flex-end spacebetween">
+                  <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                  <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                  <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                  <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                  <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                </ul>
+              </div>
+              <div class="swiper-slide feedbox">
+                <div class="feedpera font-sora color-grey border-bottom">
+                  Taylor is a professional Designer really my business by
+                  providing value to my business. Taylor is a professional
+                  Designer he really helps my business by providing value to my
+                  business. Taylor is a professional.
+                </div>
+
+                <div class="feedbackdetails flex spacebetween item-end">
+                  <div class="flex item-center">
+                    <div class="feedcircle flex item-center justify-center">
+                      <img
+                        src="./Gerold - Personal Portfolio React NextJs Template_files/1(1).jpg"
+                        alt=""
+                        class="feedimg"
+                      />
+                    </div>
+                    <div class="awardtitlepera">
+                      <p class="awardtitle color-white font-sora">
+                        Brandon Fraser
+                      </p>
+                      <p class="feedposition color-white font-sora">
+                        Senior Software Dev, Cosmic Sport
+                      </p>
+                      <ul class="rating2 flex flex-end spacebetween">
+                        <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                        <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                        <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                        <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                        <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div>
+                    <ul class="rating flex item-end spacebetween">
+                      <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                      <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                      <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                      <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                      <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                    </ul>
+                  </div>
+                </div>
+                <ul class="rating3 flex flex-end spacebetween">
+                  <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                  <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                  <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                  <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                  <i class="fa-solid fa-star" style="color: #b197fc"></i>
+                </ul>
+              </div>
+            </div>
+            <div class="swiper-pagination1"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- person info page -->
+    <div class="personinfo">
+      <div class="container personinfo1 flex">
+        <div class="contactdetails">
+          <p class="heading">BEHIND THE PIXELS</p>
+          <div class="contactsubheading">
+            <p class="subheading">Let’s Get In Touch</p>
+          </div>
+          <div class="contactpera">
+            <p class="font-sora color-grey">
+              I design and code beautifully simple things and i love what i do.
+              Just simple like that!
+            </p>
+          </div>
+
+          <div class="contactdata">
+            <div class="phonedetails flex item-center border-bottom spaceeven">
+              <div class="contactcircle flex item-center justify-center">
+                <i class="fa-solid fa-phone fa-xl" style="color: #ffffff"></i>
+              </div>
+              <div class="contactname">
+                <p class="awardtitle color-white font-sora">Phone</p>
+                <p class="font-sora color-grey phoneno">+01 123 654 8096</p>
+              </div>
+            </div>
+
+            <div class="phonedetails flex item-center border-bottom spaceeven">
+              <div class="contactcircle flex item-center justify-center">
+                <i
+                  class="fa-solid fa-envelope fa-lg"
+                  style="color: #ffffff"
+                ></i>
+              </div>
+              <div class="contactname">
+                <p class="awardtitle color-white font-sora">Email</p>
+                <p class="font-sora color-grey email">gerolddesign@mail.com</p>
+              </div>
+            </div>
+
+            <div class="phonedetails flex item-center spaceeven">
+              <div class="contactcircle flex item-center justify-center">
+                <i
+                  class="fa-solid fa-location-dot fa-lg"
+                  style="color: #ffffff"
+                ></i>
+              </div>
+              <div class="contactname">
+                <p class="awardtitle color-white font-sora">Address</p>
+                <p class="font-sora color-grey email">
+                  Warne Park Street Pine, FL 33157, New York
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contactform flex item-center justify-center">
+          <div class="form flex f-column spacebetween">
+            <div class="flex spacebetween formset">
+              <div class="flex f-column">
+                <div class="lableform">
+                  <label for="firstname" class="color-white font-sora"
+                    >FIRST NAME*</label
+                  >
+                </div>  
+                <div>
+                  <input
+                    type="text"
+                    name=""
+                    id="firstname"
+                    class="inputform"
+                    placeholder="First name"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="lname flex f-column formset">
+                <div class="lableform">
+                  <label for="lastname" class="color-white font-sora"
+                    >LAST NAME*</label
+                  >
+                </div>
+                <div>
+                  <input
+                    type="text"
+                    name=""
+                    id="lastname"
+                    class="inputform"
+                    placeholder="Last name"
+                    required
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="flname flex spacebetween formset">
+              <div class="flex f-column">
+                <div class="lableform">
+                  <label for="email" class="color-white font-sora"
+                    >EMAIL</label>
+                </div>
+                <div>
+                  <input
+                    type="email"
+                    name=""
+                    id="email"
+                    class="inputform"
+                    placeholder="Email Address"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="lname flex f-column">
+                <div class="lableform">
+                  <label for="phoneno" class="color-white font-sora"
+                    >Phone NAME*</label>
+                </div>
+                <div class="">
+                  <input
+                    type="number"
+                    name=""
+                    id="phoneno"
+                    class="inputform"
+                    placeholder="Phone No"
+                    required
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class=" ">
+              <div class="lableform">
+                <label for="message" class="color-white font-sora"
+                  >MESSAGE*</label
+                >
+              </div>
+              <div class="message">
+                <input      
+                  type="textarea"
+                  name=""
+                  id="message"
+                  class="inputform inputmessage"
+                  placeholder="Message"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="flname">
+              <a href="#" class="learnmore font-sora text-center" type=""
+                >Send Message
+                <span class="arrow"
+                  ><i
+                    class="fa-solid fa-arrow-up fa-rotate-by fa-sm"
+                    style="color: #ffffff; --fa-rotate-angle: 50deg"
+                  ></i
+                ></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- collab  section -->
+    <div class="colabpage">
+      <div class="container colabset">
+        <div class="poster flex spacebetween item-center">
+          <div class="posterwidth">
+            <img
+              src="./Gerold - Personal Portfolio React NextJs Template_files/h5-cta.png"
+              alt=""
+              class="posterimg"
+            />
+          </div>
+          <div class="posterwidth1 flex f-column spacebetween">
+            <p class="subheading color-white font-sora posterheading">
+              Ready to Collaborate and Let’s Make Magic Happen?
+            </p>
+            <p class="posterpera color-white font-sora">
+              Have a project in mind? Let’s together to bring your vision to
+              life
+            </p>
+          </div>
+          <div class="posterwidth2">
+            <a href="#" class="postercircle">
+              <i
+                class="fa-solid fa-arrow-up fa-rotate-by fa-2xl postarrow"
+                style="color: #ffffff; --fa-rotate-angle: 50deg"
+              ></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- footer section -->
+    <div class="footer">
+      <div class="container footerset">
+        <div class="footerdetails flex spacearound">
+          <div class="sitemap">
+            <p class="font-sora color-grey">Sitemap</p>
+            <ul class="sitemaplink border-right">
+              <li class="lisitemap">
+                <a href="" class="sitemapa color-white font-sora">Work</a>
+              </li>
+              <li class="lisitemap">
+                <a href="" class="sitemapa color-white font-sora">Services</a>
+              </li>
+              <li class="lisitemap">
+                <a href="" class="sitemapa color-white font-sora">Resume</a>
+              </li>
+              <li class="lisitemap">
+                <a href="" class="sitemapa color-white font-sora">Skiils</a>
+              </li>
+              <li class="lisitemap">
+                <a href="" class="sitemapa color-white font-sora">Contact</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sitemap">
+            <p class="font-sora color-grey">Contact</p>
+            <ul class="sitemaplink border-right">
+              <li class="lisitemap">
+                <a href="" class="sitemapa color-white font-sora"
+                  >hello-designer@gerold.com</a 
+                >
+              </li>
+              <li class="lisitemap">
+                <a href="" class="sitemapa color-white font-sora"
+                  >+01 123 654 8096</a
+                >
+              </li>
+              <li class="lisitemap">
+                <a href="" class="sitemapa color-white font-sora"
+                  >+01 123 654 8096</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="sitemap">
+            <p class="font-sora color-grey">Social</p>
+            <ul class="sitemaplink border-right">
+              <li class="lisitemap flex item-center">
+                <a href="#" class="socialround flex item-center justify-center">
+                  <i
+                    class="fa-brands fa-behance fa-sm"
+                    style="color: #ffffff"
+                  ></i>
+                </a>
+
+                <a href="" class="sociala color-white font-sora">Behance</a>
+              </li>
+              <li class="lisitemap flex item-center">
+                <a href="#" class="socialround flex item-center justify-center">
+                  <i
+                    class="fa-solid fa-basketball fa-sm"
+                    style="color: #ffffff"
+                  ></i>
+                </a>
+                <a href="" class="sociala color-white font-sora">Dribble</a>
+              </li>
+              <li class="lisitemap flex item-center">
+                <a href="#" class="socialround flex item-center justify-center">
+                  <i
+                    class="fa-brands fa-instagram fa-sm"
+                    style="color: #ffffff"
+                  ></i>
+                </a>
+                <a href="" class="sociala color-white font-sora">Instgram</a>
+              </li>
+              <li class="lisitemap flex item-center">
+                <a href="#" class="socialround flex justify-center item-center">
+                  <i
+                    class="fa-brands fa-twitter fa-sm"
+                    style="color: #ffffff"
+                  ></i>
+                </a>
+
+                <a href="" class="sociala color-white font-sora">Twitter</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sitemap">
+            <p class="font-sora color-grey">LEGAL DETAILS</p>
+            <ul class="sitemaplink">
+              <li class="lisitemap">
+                <a href="" class="sitemapa color-white font-sora"
+                  >Policy Privacy</a
+                >
+              </li>
+              <li class="lisitemap">
+                <a href="" class="sitemapa color-white font-sora"
+                  >Term & Conditions</a
+                >
+              </li>
+              <li class="lisitemap">
+                <a href="" class="sitemapa color-white font-sora"
+                  >Refund and Cancellation</a
+                >
+              </li>
+
+              <li class="lisitemap">
+                <a href="#" class="sitemapa color-white font-sora"
+                  >Disclaimer</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 2,
+        spaceBetween: 30,
+        autoplay: {
+          delay: 3000,
+          disableOnInteraction: false,
+        },
+
+        loop: true,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        breakpoints: {
+          100: {
+            slidesPerView: 1,
+            spaceBetween: 20,
+          },
+          640: {
+            slidesPerView: 1,
+            spaceBetween: 20,
+          },
+          768: {
+            slidesPerView: 2,
+            spaceBetween: 20,
+          },
+          1024: {
+            slidesPerView: 3,
+            spaceBetween: 50,
+          },
+          1440: {
+            slidesPerView: 3,
+            spaceBetween: 50,
+          },
+        },
+      });
+    </script>
+
+    <script>
+      var swiper = new Swiper(".mySwiper1", {
+        slidesPerView: 2,
+        spaceBetween: 30,
+        loop: true,
+        autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: ".swiper-pagination1",
+          clickable: true,
+        },
+        breakpoints: {
+          100: {
+            slidesPerView: 1,
+            spaceBetween: 20,
+          },
+          640: {
+            slidesPerView: 1,
+            spaceBetween: 30,
+          },
+          768: {
+            slidesPerView: 1,
+            spaceBetween: 30,
+          },
+          1024: {
+            slidesPerView: 2,
+            spaceBetween: 50,
+          },
+          1440: {
+            slidesPerView: 2,
+            spaceBetween: 50,
+          },
+        },
+      });
+    </script>
+
+    <script>
+      var swiper = new Swiper(".mySwiper2", {
+        slidesPerView: 7,
+        
+        loop: true,
+        allowTouchMove: true,
+        spaceBetween: 0,
+        
+          speed: 10000,   
+        autoplay: {
+                
+          disableOnInteraction: true,
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+      });
+    </script>
+
+    <script>
+      function abc(){
+      const x= document.getElementById("linkbtn");
+      const y=document.getElementById("menubar");
+      const z=document.getElementById("menuclose");
+    
+   
+      if (x.style.display=="block"){    
+        x.style.display="none";
+         y.style.display="block";
+        z.style.display="none";
+         
+      }
+      else{
+        x.style.display="block";
+        y.style.display="none";
+        z.style.display="block";
+        
+      }
+      
+    }
+
+    let displaynum=document.querySelectorAll(".num") ;
+    let interval=2000;
+
+    displaynum.forEach((displaynum) => {
+      let startNum=0;
+      let endNum=parseInt(displaynum.getAttribute("data-num"))
+      let duration=Math.floor(interval / endNum);
+
+      // console.log(endNum)
+      let counter =setInterval(function(){
+        startNum+=1;
+        displaynum.textContent=startNum;
+        if(startNum==endNum){
+          clearInterval(counter);
+        }
+      },duration)
+
+    });
+
+    
+    </script>
+  </body>
+</html>

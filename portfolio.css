@@ -1,0 +1,2434 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+--swiper-wrapper-transition-timing-function: linear !important;
+}
+
+.container {
+    margin: auto;
+    max-width: 1200px;
+}
+
+body {
+
+    overflow-x: hidden;
+
+}
+
+
+
+
+.flex {
+    display: flex;
+}
+
+.f-column {
+    flex-direction: column;
+}
+
+.spacebetween {
+    justify-content: space-between;
+}
+
+.spaceeven {
+    justify-content: space-evenly;
+}
+
+.spacearound {
+    justify-content: space-around;
+}   
+
+.justify-center {
+    justify-content: center;
+}
+
+.item-center {
+    align-items: center;
+}
+
+.font-sora {
+    font-family: "Sora", sans-serif;
+}
+
+.color-white {
+    color: white;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.color-purple {
+    color: #8750f7;
+}
+
+.color-grey {
+    color: grey;
+}
+
+.item-end {
+    align-items: end;
+}
+
+
+
+/* navigation page */
+.navbar {
+    position: sticky;
+  
+    background-color: rgb(0, 0, 0);
+    top: 0;
+    z-index: 5;
+    padding: 10px;
+}
+.animate__bounce{
+    animation-delay: 3s;
+}
+
+.logo {
+    width: 70px;
+    padding-left: 10px;
+    flex-wrap: wrap;
+}
+
+.linklist {
+    font-family: "Sora", sans-serif;
+    list-style: none;
+    /* flex-wrap: wrap; */
+    padding-right: 30px;
+}
+
+
+.navlink {
+
+    font-family: "Sora", sans-serif;
+    list-style: none;
+    color: gray;
+    padding: 8px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navlink:hover {
+    border: 1px solid rgb(135 80 247);
+    color: white;
+    border-radius: 20px;
+
+}
+
+.nlink {
+    text-decoration: none;
+    padding: 15px;
+}
+
+.menubar{
+    display: none;
+      padding: 20px;
+   
+}
+.menuclose{
+    display: none;
+    padding: 20px;
+}   
+
+.btnhireme2{
+    display: none;
+     
+}
+.socialmedia {
+    height: 25px;
+    width: 25px;
+
+    margin-right: 3px;
+    border-radius: 50%;
+    color: #8750f7;
+    text-decoration: none;
+    border: 1px solid rgb(93, 93, 93);
+}
+
+.socialmedia:hover {
+    transition: 2s;
+
+    background-color: rgb(135 80 247);
+    color: white;
+}
+
+.btnnav {
+    /* padding-right: 10px; */
+    /* flex-wrap: wrap; */
+}
+
+
+
+.navbarlink {
+   
+    color: white;
+}
+
+.btnhireme {
+    padding: 12px 18px;
+    background-color: rgb(135 80 247);
+    border-radius: 40px;
+    font-size: 15px;
+    color: rgb(255, 255, 255);
+    font-weight: 570;
+    text-decoration: none;
+}
+
+
+.arrow {
+    padding-left: 2px;
+}
+
+/* banner */
+.banner {
+    padding: 80px 0px;
+    background-color: black;
+    z-index: -7;
+    position: relative;
+}
+
+.backgroundimg {
+    height: 80%;
+    
+    position: absolute;
+    transform: translate(-80px, -160px);
+    z-index: -5;
+  bottom: 20px;
+    right: 0;
+
+
+}
+
+.bannersection1 {
+    width: 100%;
+    padding: 80px 0px;
+
+    z-index: 5;
+}
+
+#hiimg {
+    height: 20px;
+    width: 30px;
+}
+
+.bannersubheading {
+    width: 60%;
+    font-size: 55px;
+    font-weight: 700;
+    padding-bottom: 20px;
+}
+
+.bannerpera {
+    width: 38%;
+    text-align: start;
+    font-size: 16px;
+    padding-bottom: 30px;
+}
+
+.downoadcv {
+
+    padding-bottom: 20px;
+    border-radius: 50px;
+    /* background-color:  #8750f7; */
+
+
+
+}
+
+
+
+
+.tj-hero-5-thumb-shape-4-text-animed h2.first {
+    color: transparent;
+    -webkit-text-stroke: 2px hsla(0, 0%, 100%, .07);
+}
+
+.tj-hero-5-thumb-shape-4-text-animed h2.second {
+    color: transparent;
+    -webkit-text-stroke: 2px rgba(135, 80, 247, .6);
+    animation: waves 4s ease-in-out infinite;
+}
+
+.tj-hero-5-thumb-shape-4-text-animed h2 {
+
+    font-size: 450px;
+    display: inline-block;
+    position: absolute;
+    top: 30px;
+    left: 285px;
+    transform: translate(-50%, -50%);
+    margin: 0;
+}
+
+.up-down-move-2 animation {
+    transform: translateX(-15.6259px);
+}
+
+
+
+
+
+@media only screen and (min-width: 1200px) and (max-width: 1439px) {
+    .tj-hero-5-thumb-shape-3 {
+        right: 4%;
+    }
+}
+
+@media (min-width: 992px) {
+    .lg\:block {
+        display: block;
+    }
+}
+
+.tj-hero-5-thumb-shape-3 {
+    position: absolute;
+    top: 41%;
+    right: 24%;
+    transform: translateY(-50%);
+    text-align: right;
+    rotate: -90deg;
+    animation: up-down-move-2 3s infinite alternate forwards;
+}
+
+
+.tj-hero-5-thumb-shape-4 {
+    position: absolute;
+    top: 56%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+/* measure page */
+.measurepage {
+    /* padding: 80px 20px; */
+    overflow-x: hidden;
+    background-color: black;
+    
+}
+
+.bgblack {
+    background-color: black;
+    display: flex;
+    position: relative;
+    z-index: -3;
+    height: auto;
+    overflow: hidden;
+}
+
+.circle {
+    z-index: -2;
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+
+    background-color: #8750f7;
+    position: absolute;
+    top: 110px;
+
+    right: -200px;
+    filter: blur(150px);
+
+}
+
+
+.heading {
+    color: #8750f7;
+    font-family: "Sora", sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 2px;
+    padding-bottom: 20px;
+}
+
+.subheading {
+    color: white;
+    font-family: "Sora", sans-serif;
+    font-size: 23px;
+    font-size: 40px;
+    font-weight: 550;
+
+}
+
+.mesuredetails {
+ 
+  
+    padding: 80px 0px;
+    width: 100%;
+}
+
+.mesureboxs {
+    height: 320px;
+    width: 100%;
+   
+    z-index: -10;
+    padding: 20px 0px;
+
+}
+
+.mesurebox {
+    border: 1px solid rgb(43, 43, 43);
+    padding: 0px 20px;
+  
+    border-radius: 15px;
+    width: 24%;
+    height: 100%;
+}
+
+.mboxtitle {
+    font-family: "Sora", sans-serif;
+    font-size: 50px;
+    font-weight: 600;
+}
+
+.mboxpera {
+    padding: 10px;
+    font-family: "Sora", sans-serif;
+    font-size: 15px;
+    font-weight: 450;
+}
+
+/* success by number */
+.successbypage {
+    padding: 80px 0px;
+    background-color: black;
+
+}
+
+
+.subheadingwidth {
+    width: 100%;
+}
+
+.uiheading {
+
+    font-size: 30px;
+    font-weight: 500;
+
+}
+
+
+
+.uibox {
+    width: 100%;
+    padding: 25px 25px;
+
+    margin: 10PX 0PX;
+    border: 1px solid rgb(39, 39, 39);
+    border-radius: 10px;
+}
+
+
+.uibox:hover {
+    border: 1px solid #8750f7;
+}
+
+.abcd{
+    padding: 10px;
+    color: wheat;
+}
+
+
+
+.arrows:hover .uiarrow {
+    color: #8750f7;
+    rotate: 120deg;
+
+}
+
+.uiarrow {
+    color: white;
+    font-size: 30px;
+    rotate: 60deg;
+
+}
+
+
+.uipera1 {
+    padding: 20px;
+
+}
+
+.uilist {
+    padding: 30px;
+}
+
+.learnmore {
+    padding: 13px 25px;
+    /* background-color: rgb(135 80 247 ); */
+    background: #252442;
+    background: linear-gradient(273deg, rgba(37, 36, 66, 1) 0%, rgba(142, 87, 250, 1) 51%);
+    border-radius: 40px;
+    color: rgb(255, 255, 255);
+    font-weight: 570;
+    text-decoration: none;
+    width: 50%;
+     transition: 2s;
+
+}
+
+.learnmore:hover {
+    background: #252442;
+    background: linear-gradient(94deg, rgba(37, 36, 66, 1) 0%, rgba(142, 87, 250, 1) 51%);
+   
+}
+
+.uipera {
+    display: none;
+}
+
+.uiimg {
+    aspect-ratio: 1/0.7;
+    object-fit: cover;
+    border: 1px solid transparent;
+    border-radius: 30px;
+    display: none;
+}
+
+.uibox:active .uiimg {
+    display: block;
+}
+
+.uibox:active .uipera {
+    display: block;
+}
+
+
+/* client page */
+.clientpage {
+    background-color: black;
+    padding: 80px;
+
+}
+
+.clientsubwidth {
+    width: 70%;
+}
+
+
+
+
+.clientblock{
+    display: flex;
+
+}
+
+
+.clientbox {
+    border: 2px solid rgb(38, 38, 38);
+    border-radius: 15px;
+}
+
+
+.clientimage {
+    width: 100%;
+    height: 50%;
+    overflow: hidden;
+}
+
+.clientdetails {
+
+    padding: 40px 10px;
+
+
+}
+
+.swiper-pagination {
+    position: static;
+    padding: 20px 0px;
+}
+
+.clientimg {
+    width: 100%;
+    padding: 10px;
+    border-radius: 30px;
+}
+    
+
+
+
+
+
+.clientbtnlink {
+    padding: 10px;
+    border-radius: 50%;
+    color: white;
+    border: 1px solid rgb(54, 54, 54);
+}
+
+.clientbox:hover .clientbtnlink {
+    background-color: #8750f7;
+}
+
+.cheading {
+    font-weight: 600;
+    padding: 5px 0px;
+    font-size: 21px;
+}
+
+.cheading:hover {
+    color: #8750f7;
+}
+
+.cpera {
+    width: 70%;
+    color: gray;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 5px 0px;
+}
+
+
+/* award page */
+.awardspage {
+    background-color: rgb(0, 0, 0);
+    z-index: -5;
+}
+
+.circle2 {
+    z-index: -2;
+    height: 500px;
+    width: 500px;
+    border-radius: 50%;
+
+    background-color: #8750f7;
+    position: absolute;
+    left: 380px;
+    z-index: -2;
+    top: -380px;
+    filter: blur(190px);
+}
+
+.awardpagedetails {
+    overflow: hidden;
+    position: relative;
+    padding: 80px 0px;
+    z-index: 1;
+}
+
+.awardssubwidth {
+    width: 70%;
+    text-align: center;
+}
+
+
+
+
+.awardscategory1 {
+    width: 100%;
+    padding: 50px 10px;
+}
+
+.awardscategory {
+
+    padding: 6px;
+
+    border-radius: 50px;
+    background-color: #8750f7;
+}
+
+.btncate {
+    text-decoration: none;
+    font-weight: 500;
+
+}
+
+.catehover {
+    padding: 10px 15px;
+}
+
+.btncate:hover .catehover {
+    background-color: black;
+    border-radius: 50px;
+}
+
+.awardsboxs {
+    border: 2px solid rgb(45, 45, 45);
+    border-radius: 20px;
+    width: 90%;
+    padding: 20px 5px;
+}
+
+.awardsbox {
+    padding: 20px;
+}
+
+.awardtitle {
+    padding: 10px 0px; 
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.awardsubtitle {
+    padding: 10px 0px;
+}
+
+.awardpera {
+    padding: 12px 0;
+    font-size: 18px;
+    width: 76%;
+
+}
+.awardtitlepera{
+    padding: 0px 20px;
+}
+
+.border-bottom {
+    border-bottom: 2px solid rgb(45, 45, 45);
+}
+.awardboxdetails{
+    padding: 0px 20px;
+}
+.awardyear {
+    padding: 0px 5px;
+    font-size: 20px;
+    font-weight: 450;
+
+}
+
+/* skill page */
+.skillpage {
+    background-color: black;
+}
+
+.skilldetails {
+    padding: 80px 0px;
+}
+
+.skillboxs {
+    width: 100%;
+    padding: 40px 0px;
+
+
+
+}
+
+.skillbox {
+    width: 20%;
+    border: 2px solid rgb(60, 60, 60);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+
+.skillcircle {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background-color: rgb(32, 32, 32);
+}
+
+.skillimg {
+    width: 60%;
+}
+
+.skilldeta {
+    padding: 30px 0px;
+}
+
+.awarddetails {
+    padding: 30px 0px;
+}
+
+.skillpera {
+    padding: 20px 0px;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.skillicon {
+    padding-top: 10px;
+}
+
+.progressbar {
+
+    background-color: rgb(75, 75, 75);
+    border-radius: 10px;
+}
+
+
+.figma{
+    border-radius: 5px;
+    background-color: white;
+    height: 6px;
+     width: 92%;
+    padding: 2px;
+    animation: figma 2s   1  ease-in-out;
+}
+
+
+@keyframes figma {
+    0%{
+        width: 0;
+    }
+    100%{
+        width: 92%;
+    }
+    
+}
+
+
+.sketch{
+    border-radius: 5px;
+    background-color: white;
+    height: 6px;
+       width: 80%;
+    padding: 2px;
+    animation: figma 2s   1  ease-in-out;
+}
+@keyframes sketch {
+    0%{
+        width: 0;
+    }
+    100%{
+        width: 80%;
+    }
+}
+
+
+
+
+
+.xd{
+    border-radius: 5px;
+    background-color: white;
+    height: 6px;
+    padding: 2px;
+        width: 85%;
+    animation: xd 2s   1  ease-in-out;
+}
+@keyframes xd {
+    0%{
+        width: 0;
+    }
+    100%{
+        width: 85%;
+    }
+}
+
+
+.wordpress{
+    border-radius: 5px;
+    background-color: white;
+    height: 6px;
+    padding: 2px;
+    width: 99%;
+    animation: wordpress 2s   1  ease-in-out;
+}
+@keyframes wordpress {
+    0%{
+        width: 0;
+    }
+    100%{
+        width: 99%;
+    }
+}
+
+
+
+/* client feedback page */
+.feedbackpage {
+    background-color: rgb(19, 18, 31);
+}
+
+.feedback {
+    padding: 80px 0px;
+}
+
+.feedbackboxs {
+    width: 100%;
+    padding: 20px 20px;
+}
+
+.feedbox {
+    padding: 20px 20px;
+    width: 100%;
+
+    border: 2px solid rgb(61, 61, 61);
+    border-radius: 10px;
+}
+
+.feedbox:hover {
+    border: 2px solid #8750f7;
+}
+
+.swiper-wrapper {
+    padding: 50px 0px;
+}
+
+.swiper-pagination1 {
+    display: flex;
+    justify-content: center;
+
+}
+
+.play {
+    width: 7%;
+}
+
+.feedpera {
+    line-height: 2;
+    font-weight: 500;
+    font-size: 18px;
+    padding: 20px 0px;
+}
+.rating{
+    font-size: 14px;   
+}
+.rating2{
+    display: none;
+}
+.rating3{
+    display: none;
+}
+.fa-star{
+    padding: 1px;
+}
+
+.feedbackdetails {
+    padding: 20px 0px;
+
+}
+
+
+.feedcircle {
+    height: 70px;
+    width: 70px;
+    border: 1px solid rgb(125, 125, 125);
+    border-radius: 50%;
+
+
+}
+
+.feedimage {
+
+}
+
+.feedposition {
+    font-weight: 300;
+}
+
+
+
+.feedimg {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+
+/* person info page */
+.personinfo {
+    padding: 80px 0px;
+    background-color: black;
+}
+
+.contactdetails {
+    width: 40%;
+}
+
+.contactsubheading {}
+
+.contactpera {
+    width: 80%;
+    padding: 25px 0px;
+}
+
+.contactdata {
+    width: 75%;
+    padding: 20px;
+    border: 2px solid rgb(74, 74, 74);
+    border-radius: 8px;
+}
+
+.email:hover {
+    color: #8750f7;
+}
+
+.contactcircle {
+    height: 60px;
+    width: 60px;
+
+    background: #6022c3;
+    background: linear-gradient(12deg, rgb(93, 28, 199) 0%, rgb(40, 40, 40) 100%);
+    border-radius: 50%;
+}
+
+.phoneno {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.email {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.contactname {
+    width: 50%;
+    padding: 20px 0px;
+}
+
+.contactform {
+    width: 60%;
+    border: 2px solid rgb(92, 92, 92);
+    border-radius: 20px;
+}
+
+.form {
+    padding: 20px;
+}
+
+.flname {
+    padding: 30px 0px;
+}
+
+
+.lableform {
+    font-weight: 600;
+    padding: 20px 0px;
+
+}
+
+.inputform {
+    padding: 15px 30px;
+    width: 95%;
+    background: none;
+    outline: none;
+    border: 2px solid rgb(87, 87, 87);
+    text-decoration: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 18px;
+
+}
+
+
+.inputform::placeholder {
+    color: gray;
+    font-family: "Sora", sans-serif;
+}
+
+.inputmessage {
+    width: 100%;
+    padding: 80px;
+
+}
+
+.message {
+    width: 100%;
+
+
+}
+
+
+/* colab page */
+
+.colabpage {
+    padding: 80px 0px;
+    background-color: black;
+
+
+}
+
+.poster {
+    width: 100%;
+    padding: 20px 40px;
+
+    background: #3F5EFB;
+    background: radial-gradient(circle, rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+
+    border: 2px solid transparent;
+    border-radius: 30px;
+    position: relative;
+}
+
+.posterimg {
+
+    border-radius: 30px;
+}
+
+.posterheading {
+
+    font-weight: 700;
+    padding: 30px 30px;
+    font-size: 50px;
+    width: 80%;
+}
+
+.posterpera {
+    padding: 10px 30px;
+    font-size: 17px;
+    width: 80%;
+}
+
+.postercircle {
+
+    padding: 35px 35px;
+    border-radius: 50%;
+   
+    background-color: black;
+    position: absolute;
+    bottom: 50px;
+    right: 50px;
+}
+
+
+/* footer page */
+.footer {
+    padding: 40px 0px;
+    background-color: black;
+}
+
+.footerdetails {
+    width: 100%;
+    padding: 60px 40px;
+    border: 2px solid rgb(74, 74, 74);
+    border-radius: 10px;
+
+}
+
+.sitemaplink {
+    padding: 20px 0px;
+}
+
+.sitemapa {
+    text-decoration: none;
+}
+
+.sitemapa:hover {
+    color: #6022c3;
+}
+
+.lisitemap {
+    padding: 7px 0px;
+    list-style: none;
+
+
+}
+
+.border-right {
+
+    padding-right: 100px;
+    height: 180px;
+    border-right: 2px solid rgb(61, 61, 61);
+}
+
+.socialround {
+    height: 30px;
+    width: 30px;
+    margin-right: 3px;
+    border-radius: 50%;
+
+    text-decoration: none;
+    border: 1px solid rgb(93, 93, 93);
+}
+
+.sociala {
+    text-decoration: none;
+}
+
+
+
+
+
+.sociala:hover {
+    color: #8750f7;
+}
+
+.lisitemap:hover .socialround {
+    background-color: #8750f7;
+}
+
+.lisitemap:hover .sociala {
+    color: #8750f7;
+}
+
+/* brandanimation */
+.brandanimation {
+
+    background-color: #8750f7;
+
+
+}
+
+.aniscroll {
+    animation: scroll 1s infinite;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    /* animation-timeline: linear;
+    animation-duration: 2s; */
+
+
+}
+
+@keyframes scroll {
+    form {
+        transform: translateX(0px);
+    }
+
+    to {
+        transform: translateX(1200px);
+    }
+
+    /* 0%{
+       transform: translateX(0px);
+    }
+     50%{
+        transform:translateX(-500px);
+    }
+     100%{
+        transform:translateX(-1000px) ;
+    }  */
+}
+
+/* laptop screen */
+
+@media (max-width:1200px) {
+    .logo {
+      
+        padding-left: 25px;
+    }
+
+    .btnhireme {
+        padding: 12px;
+    }
+
+    .btnnav {
+        /* padding: 10px 25px; */
+    }
+
+    .banner {
+        flex-wrap: wrap;
+        overflow-x: hidden;
+    }
+
+    .heading{
+       padding: 0px;
+    }
+    .subheading {
+        font-size: 22px;
+        width: 100%;
+        padding: 25px 0px;
+     
+
+    }
+
+    .learnmore {
+        margin: 30px 0px;
+    }
+
+    .tj-hero-5-thumb-shape-3 {
+        display: none;
+    }
+
+    .tj-hero-5-thumb-shape-4 {
+        display: none;
+    }
+
+    .backgroundimg {
+        height: 90%;
+        transform: translate(-1px, -128px);
+
+
+    }
+
+    .bannersection1 {
+        padding: 0px 20px;
+    }
+
+    .scrollimg {
+        height: 20px;
+        width: 85%;
+    }
+
+    .uibox {
+        width: 100%;
+    }
+
+    .clientsubheading {
+        flex-wrap: wrap;
+        justify-content: none;
+
+    }
+
+    .clientsubheading {
+        display: block;
+
+    }
+    .clientslide{
+        width: 100%;
+    }
+    .clientboxs{
+        height: 100%;
+        width: 100%;
+        padding: 0px 0px;
+    }
+
+    .skillboxs {
+        display: flex;
+        
+        grid-template-columns: 2fr 2fr;
+        justify-content: center;
+    }
+
+    .skillbox {
+        width: 20%;
+        margin: 10px;
+    }
+    .skillcircle {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    background-color: rgb(32, 32, 32);
+    }
+
+    .feedbackboxs {
+     
+      
+    }
+    .mySwiper1{
+        padding: 0px 40px;
+    }
+    
+    .feedbox {
+        height: auto;
+        width: 100%;
+    }
+
+    .feedpera {
+        font-size: 15px;
+    }
+
+    .awardtitle {
+        font-size: 18px;
+        padding: 10px 0px;
+    }
+    .awardpera{
+        width: 100%;
+    }
+
+    .feedposition {
+        padding: 10px 0px;
+        font-size: 12px;
+    }
+
+    /* .feedbackdetails {
+        display: grid;
+        grid-template-columns: 2fr 2fr;
+    } */
+
+    .personinfo1 {
+        display: flex;
+        justify-content: center;
+        padding: 20px;
+        font-size: 15px;
+    }
+    .inputform::placeholder {
+        font-size: 15px;
+    }
+
+    .contactdetails {
+        padding: 0px 20px;
+        width: 100%;
+        
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+    }
+
+    .contactsubheading {
+        padding: 2px 0px;
+    }
+
+    .contactpera {
+        padding: 2px 0px;
+        width: 100%;
+        
+    }
+    .cpera{
+        width: 100%;
+    }
+
+    .contactdata {
+        width: 100%;
+        margin: 10px 0px;
+    }
+    .posterwidth1 {
+        display: grid;
+        justify-content: center;
+       width: 100%;
+    }
+    .posterheading{
+        width: 90%;
+        font-size: 45px;
+       
+    }
+    .phonedetails {
+        width: 100%;
+        text-wrap: wrap;
+    }
+
+    .contactform {
+      
+        width: 100%;
+    }
+
+    .poster {
+        display: flex;
+        padding: 0px 20px;
+        width: 100%;
+    }
+    .posterimg{
+        padding: 20px;
+        border-radius: 50px;
+    }
+    .postercircle {
+        right: 15px;
+        bottom: 15px;
+    }
+    .colabpage {
+        display: flex;
+        padding: 80px 20px;
+        justify-content: center;
+    }
+    .posterpera {
+        padding: 10px 0px;
+    }
+
+    .sitemaplink {
+        border: none;
+    }
+
+    .footerdetails {
+        padding: 20px;
+        width: 90%;
+    }
+
+    .footerset {
+        display: flex;
+        justify-content: center;
+    }
+
+ 
+}
+
+@media (min-width:890px){
+    .menuset{
+       display: none  !important;
+    }
+    .linkbtn{
+        display: flex !important;   
+    }
+}
+
+/* tablet screen */
+@media (max-width:890px) {  
+
+    .navbar{
+        /* position: inherit;
+         */
+        
+         display: block;
+    }
+  
+    .logo {
+        height: 70px;
+        width: 100px;
+
+        padding-left: 25px;
+    }
+    .menubar{
+        display: block;
+        font-size: 50px;
+    }
+    .btnhireme2{
+        display: block;
+       padding: 10px 14px;
+    background-color: rgb(135 80 247);
+    border-radius: 40px;
+    font-size: 15px;
+    color: rgb(255, 255, 255);
+    font-weight: 570;
+    text-decoration: none;
+    }
+   
+    .linklist{
+        display: block;
+        background-color: rgb(0, 0, 0);
+        color: white;
+        font-size: 20px;
+        padding: 20px;
+    }
+
+    .menuclose{
+        display: none;
+        font-size: 50px;
+    }
+    .btnnav{
+        display: none;
+    }
+
+    /* .btnhireme {
+        padding: 12px;
+    }
+
+    .btnnav {
+        padding: 10px 25px;
+    } */
+
+    .linkbtn{
+        display: none;
+    }
+
+    .banner {
+        flex-wrap: wrap;
+        overflow-x: hidden;
+    }
+    .heading{
+        padding: 5px 0px;
+        text-align: center;
+    }
+    .subheading {
+        padding: 20px 0px;
+        font-size: 22px;
+        width: 100%;
+        text-align: center;
+    }
+    .bannersubheading{
+        font-size:44px ;
+    }
+   .btnset{
+    display: flex;
+    justify-content: center;
+  
+   }
+    
+
+    .learnmore {
+        justify-content: left;
+        text-align: center;
+        font-size: 15px;
+        width: 30%;
+        padding: 10px 15px;
+        margin: 0px;    
+    }
+
+    .tj-hero-5-thumb-shape-3 {
+        display: none;
+    }
+
+    .tj-hero-5-thumb-shape-4 {
+        display: none;
+    }
+
+    .backgroundimg {
+
+        transform: translate(76px, -118px);
+
+
+    }
+
+    .bannersection1 {
+        padding: 0px 20px;
+    }
+
+    .scrollimg {
+        height: 20px;
+        width: 70%;
+    }
+
+    .mesureboxs {
+        display: block;
+        height: auto;
+
+    }
+ 
+    .mesurebox {
+        padding: 40px;
+        
+        margin: 10px 0px;
+        width: 100%;
+    }
+
+    .clientsubheading {
+        flex-wrap: wrap;
+        justify-content: none;
+
+    }
+
+    .clientsubheading {
+        display: block;
+
+    }
+  
+
+   
+
+    .skillboxs {
+        /* display: grid;
+        grid-template-columns: 2fr 2fr;
+        justify-content: center; */
+        flex-wrap: wrap;
+    }
+
+    .skillbox {
+        width: 90%;
+        margin: 10px;
+    }
+
+    .feedbackboxs {
+   
+        padding: 10px 20px;
+
+    }
+    .feedbox {
+        height: auto;
+        width: 100%;
+        padding: 10px;
+    }
+
+
+ 
+
+    .feedpera {
+        font-size: 15px;
+        padding: 20px;
+    }
+
+
+    .awardtitle {
+        font-size: 18px;
+        padding: 10px 0px;
+    }
+    .awardscategory1 {
+        width: 70%;
+        padding: 50px 10px;
+    }
+    .awardsboxs{
+        width: 70%;
+        padding: 0px;
+    }
+    .awardpera{
+
+    }
+    .awardyear{
+        font-size: 15px;
+    }
+    .feedposition {
+        padding: 10px 0px;
+        font-size: 12px;
+    }
+
+    /* .feedbackdetails {
+        display: grid;
+        grid-template-columns: 2fr 2fr;
+    }
+ */
+    .rating{
+        display: none;
+    }
+    .rating2{
+        display: block;
+        font-size: 10px;
+    }
+    .personinfo1 {
+        display: grid;
+        justify-content: center;
+    }
+
+    .contactdetails {
+        padding: 0px;
+        width: 100%;
+
+    }
+
+    .contactsubheading {
+        padding: 2px 0px;
+    }
+
+    .contactpera {
+        padding: 2px 0px;
+        text-align: center;
+    }
+
+    .contactdata {
+        width: 100%;
+        margin: 10px 0px;
+    }
+
+    .phonedetails {
+        width: 100%;
+    }
+
+    .contactform {
+        display: block;
+        width: 100%;
+    }
+     .colabset{
+        display: flex;
+        justify-content: center;
+    }
+    .poster {
+        display: block;
+        padding: 90px 0px;
+
+        width: 90%;
+    }
+
+    .colabpage {
+        display: flex;
+        justify-content: center;
+    }
+  
+
+    .posterwidth {
+        display: flex;
+        justify-content: center;
+    }
+    .feedbackdetails{
+        padding: 5px 0px;
+    }
+
+    .posterwidth1 {
+        display: grid;
+        justify-content: center;
+        width: 100%;
+        padding: 0px 20px;
+    }
+
+
+    .posterpera {
+        width: 100%;
+        text-align: center;
+    }
+    .posterheading{
+        text-align: center;
+    }
+    
+
+    .postercircle {
+        right: 10px;
+        bottom: 10px;
+        padding: 20px;
+    }
+
+    .sitemaplink {
+        border: none;
+       
+    }
+
+    .footerdetails {
+        display: grid;
+        grid-template-columns: 2fr 2fr;
+        width: 90%;
+    }
+
+    .footerset {
+        display: flex;
+        justify-content: center;
+    }
+
+    .sitemap {
+        padding: 10px 0px;
+    }
+
+
+
+}
+
+/* phone screen small /medium/large  */
+
+@media (max-width:600px) {
+
+    .btnhireme {
+        padding: 8px 8px;
+        font-size: 12px;
+    }
+
+    
+    .logo {
+        width: 70px;
+        height: 50px;
+    }
+   
+    .heading{
+        padding: 5px 0px;
+      
+        font-size: 10px;
+    
+    }
+    .subheading{
+        font-size: 16px;
+        padding: 8px 0px;
+    }
+  
+    .learnmore {
+        padding: 10px 10px; 
+        width: 30%;
+        font-size: 10px;
+        text-align: center;
+    }
+    
+
+    .navlink {
+        font-size: 12px;
+    }
+
+    
+  
+    .hiimg {
+        height: 5px;
+        width: 5px;
+    }
+
+    .title {
+        font-size: 15px;
+    }
+
+    
+    .backgroundimg {
+        display: block;
+        height: 80%;
+        transform: translate(29px, -110px);
+    }
+
+    .bannersubheading {
+        font-size: 29px;
+        width: 60%;
+    }
+
+    .bannerpera {
+        width: 50%;
+        font-size: 12px;
+    }
+
+   
+    .circle{
+        display: none;
+    }
+    .circle2{
+        display: none;
+    }
+
+    .uiheading {
+        font-size: 18px;
+    }
+
+    .successbypage,.clientpage,.awardpagedetails,.skilldetails,.feedback,.personinfo,.colabpage{
+        padding: 40px 0px;
+    }
+    
+    .uiarrow {
+        font-size: 18px;
+    }
+    
+    .btncate{
+        font-size: 10px;
+    }
+    
+    .skillboxs {
+        display: block;
+        padding: 20px;
+
+    }
+
+    .skillbox {
+       
+        margin: 10px;
+    }
+
+    .awarddateset{
+        padding: 10px 0px;
+    }
+    .awardsbox{
+        display: block;
+        padding: 10px;
+    }
+    .awardicon{
+        padding:0px 20px ;
+    }
+    .awarddateset{
+        padding:0px 20px ;
+    }
+  
+    .awardtitle{
+        font-size: 16px;
+    }
+    .awardsubtitle{
+        font-size: 14px;
+        width: 100%;
+    }
+     .awardsboxs{
+        width: 70%;
+        padding: 0px;
+    }
+    
+    .awardpera{
+        font-size: 12px;
+        padding: 10px 0px;
+    }
+    .awarddateset{
+        padding: 10px 20px;
+    }
+    .awardyear{
+        font-size: 14px;
+    }
+    
+    .skillpera{
+        font-size: 12px;
+    }
+    .feedpera{
+        font-size: 12px;
+        padding: 20px;
+    }
+    .feedposition{
+        font-size: 9px;
+      
+    }
+    .feedcircle{
+        height: 50px;
+        width: 50px;
+    }
+    .feedimg{
+        height: 35px;
+        width: 35px;
+    }
+   
+    .posterimg{
+        height: 250px;
+        padding: 0px ;
+    }
+    .posterpera{
+        font-size: 12px;
+        padding: 10px 0px;
+        text-align: center;
+    }
+    .inputform::placeholder {
+        font-size: 15px;
+    }
+
+    
+    .poster{
+        padding: 40px 0px;
+    }
+    .postercircle{
+        padding: 15px;
+        bottom: 0px;
+        right: 20px;
+
+    }
+    .contactpera{
+        font-size: 12px;
+        text-align: center;
+        width: 100%;
+    }
+    .email{
+        font-size: 10px;
+    }
+    .phoneno{
+        font-size: 10px;
+    }
+    .feedbackboxs{
+       padding: 10px 10px;
+    }
+   
+ 
+    .contactcircle{
+         height: 40px;
+        width: 40px;
+        font-size: 12px;
+    }
+     .footerdetails {
+        display: block;
+        padding: 20px;
+    }
+    /* .sitemaplink{
+        font-size: 12px;
+        padding: 5px 0px;
+    }
+    .posterheading{
+        text-align: center;
+    }
+    .sitemap{
+        padding: 05px 0px;
+        font-size: 14px;
+    } */
+     .socialround {
+    height: 20px;
+    width: 20px;
+    font-size: 12px;
+    justify-content: center;
+    align-items: center;
+    }
+    .socialmedia{
+        height: 20px;
+        width: 20px;
+        font-size: 12px;
+    }
+    
+}
+
+@media (max-width:450px){
+        .nlink{
+            padding: 5px;
+        }
+        .heading{
+            text-align: center;
+        }
+        .subheading{
+            font-size: 20px;
+            text-align: center;
+            width: 100%;
+        }
+        .bannersection1{
+            display: flex;
+            align-items: center;
+        }
+        .banner{
+            padding: 20px 0px;
+        }
+        .title{
+            text-align:center;
+        }
+        .bannerheadingset{
+            display: flex;
+            justify-content: center;
+            padding: 5px 0px;
+        }
+        .bannerperaset{
+            display: flex;
+            justify-content: center;
+            width: 100%;
+        }
+        .bannersubheading{
+            font-size: 30px;
+            width: 100%;
+            text-align: center;
+        }
+        .bannerpera{
+            width: 100%;
+            text-align: center;
+        }
+        #hiimg {
+            width: 25px;
+        }
+        .learnmore{
+            padding: 10px 5px;
+            font-size: 10px;
+            width: 38%;
+            text-align: center;
+            margin: 2px 0px;
+
+        }
+        .brandswiper{
+            padding: 15px;
+        }
+        .awarddateset{
+            display: flex;
+            justify-content: center;
+            padding: 10px 0px;
+        }
+        
+        .clientslide{
+            padding:0px 20px ;
+        }
+        .mesuredetails{
+            padding: 20px 0px;
+        }
+        .mesureheadingset{
+            display: flex;
+            justify-content: center;
+        }
+        .mesuresubheadinset{
+             text-align: center;
+        }
+        .designbox{
+            padding: 0px 10px;
+        }
+        .mesureboxs{
+            padding: 5px 0px;
+        }
+        .mboxtitle{
+            font-size: 40px;
+        }
+        .mboxpera{
+            font-size: 12px;
+        }
+        .successbypage{
+            padding: 20px 0px;
+        }
+        .clientdetails{
+            padding:10px;
+        }
+        .clientpage{
+            padding: 20px 0px;
+        }
+        .cpera{
+            width: 100%;
+        }
+        .cheading{
+            font-size: 16px;
+        }
+        .btnset{
+            display: flex;
+           justify-content: center;
+        }
+        .clientswiper{
+            padding: 5px;
+        }
+        .backgroundimg {
+        display: none;
+        }
+        .awardpagedetails{
+            padding: 20px 0px;
+        }
+        .awardscategory1{
+            padding: 10px;
+        }
+        .awardscategory{
+            padding:3px ;
+        }
+        .awardsbox{
+            padding: 2px 0px;
+        }
+        .catehover{
+            padding: 8px;
+            font-size: 12px;
+        }
+        
+        .awardicon{
+            display: flex;
+            justify-content: center;
+            padding: 5px 0px;
+        }
+        .awardtitle,.awardsubtitle{
+            text-align: center;
+        }
+        .skilldetails{
+            padding: 20px 0px;
+        }
+        .awardtitle{
+            padding: 5px 0px;
+            font-size: 12px;
+        }
+
+        .awardpera {
+            width: 100%;
+            font-size: 12px;
+            padding: 5px 0px;
+            text-align: center;
+        }
+        .rating2{
+            display: none;
+        }
+        .rating3{
+            display: block;
+            font-size: 7px;
+        }
+        .feedbackboxs{
+            
+        }
+        .feedcircle{
+            height: 35px;
+            width: 35px;
+        }
+        .feedimg{
+            height: 25px;
+            width: 25px;
+        }
+        
+        .feedpera{
+            padding: 20px;
+       
+        }
+       
+        .feedback{
+            padding: 20px 0px;
+
+        }
+        .feedposition{
+            text-align: center;
+        }
+        .personinfo{
+            padding: 20px 0px;
+        }
+        .contactdetails{
+            padding: 0px;
+        }
+        .contactpera{
+            width: 100%;
+            text-align: center;
+        }
+        .phoneno{
+            width: 100%;
+            text-align: center;
+        }
+        .email{
+            text-align: center;
+        }
+        .form{
+            padding: 5px;
+        }
+        .formset{
+            display: block;
+            padding: 0px 0px;
+        }
+        .contactform{
+            padding: 0px 10px;
+        }
+        .lableform {
+            font-weight: 600;
+            font-size: 12px;
+            padding: 12px 0px;
+        }
+        .inputform{
+            padding: 10px 10px;
+            width: 100%;
+        }
+        .inputform::placeholder {
+        font-size: 14px;
+        }
+        .inputmessage{
+            padding: 40px 10px;
+        }
+        .colabpage{
+            padding: 20px 0px;
+        }
+        .posterimg {
+        height: 220px;
+        padding: 0px;
+        }
+        .postercircle{
+            bottom: 7px;
+            right: 7px;
+            padding: 10px;
+        }
+        .postarrow{
+            font-size: 24px;
+        }
+        .sitemapa{
+            font-size: 15px;
+            padding: 10px 0px;
+        }
+
+        .sitemaplink{
+            padding: 5px 0px;
+        }
+        .sitemap{
+            padding: 5px 0px;
+        }
+        .footerdetails{
+            padding: 10px;
+        }
+    .btnhireme{
+        padding: 7px 10px;
+        
+    }
+}
+@media  (max-width:300px){
+    .btnhireme{
+       display: block;
+    }
+}
+
+@media (max-width:250px){
+    
+    .navlink {
+        font-size: 10px;
+    }
+    .socialmedia{
+        margin: 5px;
+    }
+    .heading{
+        font-size: 5px;
+    }
+    .subheading{
+        font-size: 10px;
+    }
+    .bannersubheading{
+        font-size: 20px;
+    }
+    .title{
+        font-size: 10px;
+    }
+    #hiimg{
+        height: 10px;
+        width: 10px;
+    }
+ 
+    .bannerpera{
+        font-size: 10px;
+
+    }
+    .learnmore{
+        padding: 5px 7px;
+        font-size: 5px;
+        text-align: center;
+    }
+    .banner{
+        position: static;
+       
+    }
+    .mesurebox{
+        padding: 20px;
+    }
+    .mboxtitle {
+        font-size: 20px;
+    }
+    .mboxpera{
+        font-size: 10px;
+    }
+    .bgblack{
+        z-index: 3;
+    }
+    .uiheading{
+        font-size: 10px;
+    }
+    .uibox{
+        padding: 10px;
+    }
+    .uiarrow{
+        font-size: 10px;
+    }
+    .clientdetails{
+        padding: 5px;
+    }
+    .clientbtn{
+        padding: 5px;
+    }
+    .clientbtnlink{
+    font-size: 10px;
+    }
+   
+    .cheading{
+        font-size: 12px;
+    }
+    .cpera{
+        font-size: 10px;
+    }
+    .catehover {
+        padding: 8px;
+        font-size:5px;
+    }
+    .awardicon{
+        height: 50px;
+    }
+    .awardtitle{
+        font-size: 8px;
+   
+    }
+   
+    .awardsubtitle{
+        font-size: 12px;
+    }
+    .awardpera{
+        font-size: 10px;
+    }
+    .awardyear{
+        font-size: 12px;
+    }
+    .skillcircle{
+        height: 35px;
+        width: 35px;
+    }
+    .skillpera{
+        font-size: 10px
+    }
+    
+    .personinfo{
+        padding: 5px;
+    }
+    .awardtitlepera{
+        padding:0px;
+        font-size: 7px;
+    }
+   
+
+    .feedcircle{
+        height: 20px;
+        width: 20px;    
+    }
+    .feedimg{
+       height: 15px;
+       width: 15px;     
+    }
+    .feedpera{
+        padding: 2px;
+        font-size: 10px;
+    }
+   
+    .feedposition{
+        font-size: 5px;
+        width: 100%;
+    }
+    .phoneno{
+        font-size: 6px;
+    }
+    .email{
+        font-size: 6px;
+        width: 100%;
+    }
+    .contactpera{
+        font-size: 10px;
+        width: 100%;;
+    }
+    .contactcircle {
+        height: 25px;
+        width: 25px;
+        font-size: 8px;
+    }
+    .contactdata{
+   
+    }
+    .contactform{
+        padding-left: 20px;
+    }
+    .lableform{
+        font-size: 10px;
+    }
+    .inputform{
+        padding: 1px 0px;
+        width: 90%;
+    }
+    .inputform::placeholder {
+        font-size: 10px;
+    }
+    .poster{
+        padding: 30px 0px;
+    }
+    .posterimg{
+        height: 125px;
+    }
+    .posterpera{
+        font-size: 10px;
+    }
+    .sitemap{
+        font-size: 12px;
+    }
+    .sitemapa{
+        font-size: 10px;
+    }
+    .lisitemap{
+        font-size: 10px;
+    }
+    .container{
+        margin: auto;
+        width: 100%;
+    }
+   
+}
+
+@media (max-width:140px) {
+    *   {
+        background-color: black;
+    }
+}
